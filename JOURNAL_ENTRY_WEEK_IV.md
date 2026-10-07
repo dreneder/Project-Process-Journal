@@ -1,0 +1,9 @@
+This week we had the chance to experiment more with the multichannel recording app, which helped us understand a bit better how we could actually capture the type of audio that our project needs. It was useful to move away from just researching the technology and actually start testing it.
+
+We also spoke with Florian again on Friday and were able to define a more concrete direction for the next step. Instead of trying to build the entire project right away, we need to have a basic web platform where we can test the different elements of the project together, basically a **prototype of the prototype** :) This would allow us to see how the map, 360 images and immersive audio could work together before worrying about making the experience more complete.
+
+With this in mind, I started working on a possible pipeline for the project. I am looking at how we can go from recording the audio, processing it, and eventually getting it into the web platform in a way that can be played back properly. This is probably one of the more technical parts of the project, so I think it is important to figure out the pipeline early instead of building the interface first and then discovering that the audio doesn't work the way we expected.
+
+At the same time, Daniel was experimenting with importing ambisonics audio and a 360-degree image into a web page. This was a good way of testing some of the main technologies separately before trying to connect everything together. If we can get the 360 image and immersive audio working in the browser, we will have a pretty good starting point for our prototype.
+
+Overall, this week felt like the project moved from mostly research and questions into actually testing things. We still have a lot to figure out, especially how all the different technologies will communicate with each other, but having a small working prototype should help us understand what is realistic for the final project.
