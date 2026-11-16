@@ -1,7 +1,0 @@
-This week we continued working on pretty much the same tasks as last week, with everyone making progress on their respective parts of the project. We are still focusing on getting the basic platform working and figuring out how to connect all the different elements together.
-
-On my side, I've been looking into the Hoast360 GitHub repository to see how we could use it to demonstrate the platform. The idea is to have something functional that we can show and test, even if it is still far from the final experience. This should also help us identify what is missing and what needs more attention before we start expanding the project.
-
-We are also getting to a point where we feel like we should start focusing a bit more on gathering content. So far, most of our efforts have been on the technical side, but having more 360-degree pictures and audio recordings would allow us to demonstrate the platform better and test it with different locations.
-
-I think this will be an important next step, since having a working platform is one thing, but actually having enough content to explore will help us understand how the experience feels from a user's perspective. It should also give us a better idea of what still needs to be improved.

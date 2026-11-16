@@ -1,0 +1,9 @@
+This week we spent most of our time preparing the presentation to show the class what we have been working on so far. Since we have explored quite a few different concepts and technologies over the past weeks, we wanted to organize everything in a way that would help explain not only what we are building, but also the process that brought us to this point.
+
+We decided to focus on showing the different technologies we researched, the ideas we explored and the issues we faced along the way. We also wanted to present our workflow and how we divided the different tasks among the group.
+
+Besides preparing the presentation, we also spent some time putting together the first version of the website, which we plan to demonstrate at the end. Although it is still very much a work in progress, having something functional to show should help the class better understand what we are trying to achieve.
+
+I think one of the interesting things about preparing this presentation was having to look back at everything we have done so far and organize it into something that makes sense to someone who hasn't been following the project. Since we have been working on different parts separately, it was also a good opportunity to see how much progress we have made as a group and how these different elements relate to each other.
+
+It also made us realize that, although we have explored quite a few technologies, there is still a lot of work to do to turn these experiments into a more complete experience. Hopefully, showing our first version of the website will also give us some useful feedback from the class and help us decide what to prioritize next.
