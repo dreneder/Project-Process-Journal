@@ -1,0 +1,7 @@
+This week we made quite a bit of progress on the platform itself. We were able to implement a list view as an alternative to the map, giving users another way to navigate through the different locations. We also continued working on the map and the exploration page, making the experience a bit more complete.
+
+One of the new elements we started working on is a tutorial div that will guide users through their first visit to the website. Since there are different ways of interacting with the platform, we felt it was important to give users some initial directions without making the experience too complicated.
+
+All the audio recordings and 360-degree pictures we gathered have now been properly uploaded to the platform. Both the map and the list view are now pulling the location information directly from our MongoDB database, which is an important step towards making the platform more modular and making it easier to add new locations in the future.
+
+I think one of the most satisfying things about this week was seeing the different parts that we have been working on separately finally coming together. Having actual content and different ways of navigating through it makes the platform feel much closer to what we initially envisioned. We are also getting to a point where we can focus a bit more on the user experience rather than just getting the different technologies to work together.
