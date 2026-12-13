@@ -1,0 +1,7 @@
+This week I started looking into deploying the platform so that we could have it accessible online rather than only running it locally. Unfortunately, my first attempt at deploying it to Vercel didn't work because our 360-degree image files were too heavy. Given the nature of our project and the amount of content we eventually want to have on the platform, we decided to look into moving these files to AWS instead of having them directly within the project.
+
+This week has also been quite heavy in terms of workload, since most of our other projects are due around the same time. Despite that, we managed to keep consistent communication within the group and continued working on our respective tasks whenever we had the time.
+
+Since we are getting closer to the showcase, our main priority is to make sure that what we already have works well rather than trying to introduce too many new features. There are still a few things that need to be adjusted, both in terms of functionality and visuals, but I think we are in a good position to have a solid final prototype.
+
+Hopefully, by solving the deployment issue and making these last adjustments, we will be able to dedicate more time to testing the experience before presenting it.

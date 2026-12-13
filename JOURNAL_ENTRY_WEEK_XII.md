@@ -1,0 +1,9 @@
+This last week was mostly dedicated to making the final adjustments to the platform and preparing for our showcase. Daniel and Hugo managed to get the tutorial and list pages working well, while Will focused on improving the 360-degree exploration page. On my side, I took care of some final adjustments to the map, including adding images to the location thumbnails and properly naming all the locations. I was also finally able to successfully deploy the platform to Vercel.
+
+The showcase itself went really well! We had the chance to demonstrate the platform using a touchscreen and headphones, which I think was a great way of presenting the experience. The setup worked really well and allowed people to explore the different locations themselves while experiencing the immersive audio, rather than just watching us demonstrate the website.
+
+Florian seemed really happy with the result of our work, and we also received very positive feedback from many of our peers and other professors who came to try the experience. It was particularly satisfying to see people interacting with the platform after spending so much time working on its different elements separately.
+
+Looking back at our first few weeks, when we had more questions than ideas, I think we managed to accomplish quite a lot. One of the things I mentioned in my very first journal entry was that I would rather have a well-finished **prototype** than a mediocre **product**, and I think we managed to achieve that. Although there is still a lot of potential for the platform to grow, we were able to demonstrate the main concepts that we initially set out to explore.
+
+I'm really happy with what we accomplished as a group this semester, especially considering the variety of technologies we had to research, learn and eventually bring together into one experience. Seeing everything working during the showcase and getting such positive feedback was a very rewarding way to finish the semester.
